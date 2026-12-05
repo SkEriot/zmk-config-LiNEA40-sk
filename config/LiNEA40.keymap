@@ -57,7 +57,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -117,10 +117,10 @@
 
         COUSOR {
             bindings = <
-&kp MINUS   &kp N7           &kp N8        &kp N9                     &kp LS(EQUAL)                            &kp INT_YEN              &kp SEMICOLON   &mkp MB3                       &kp SQT          &kp HOME
-&kp PERIOD  &kp NUMBER_4     &kp N5        &kp NUMBER_6               &kp N0                                   &kp RS(INTERNATIONAL_1)  &mkp MB1        &kp UP_ARROW                   &mkp MB2         &lt 5 END
-&kp COMMA   &kp NUMBER_1     &kp NUMBER_2  &kp NUMBER_3               &kp SLASH                                &kp AT_SIGN              &kp LEFT_ARROW  &kp DOWN_ARROW                 &kp RIGHT_ARROW  &trans
-&trans      &kp PRINTSCREEN  &trans        &mt LEFT_SHIFT LANGUAGE_2  &trans         &kp LANGUAGE_1    &trans  &trans                                   &mt (RIGHT_WIN) RS(SEMICOLON)  &kp RS(SQT)      &trans
+&kp MINUS   &kp N7                    &kp N8        &kp N9                     &kp LS(EQUAL)                            &kp INT_YEN              &kp SEMICOLON   &mkp MB3                       &kp SQT          &kp HOME
+&kp PERIOD  &kp NUMBER_4              &kp N5        &kp NUMBER_6               &kp N0                                   &kp RS(INTERNATIONAL_1)  &mkp MB1        &kp UP_ARROW                   &mkp MB2         &lt 5 END
+&kp COMMA   &kp NUMBER_1              &kp NUMBER_2  &kp NUMBER_3               &kp SLASH                                &kp AT_SIGN              &kp LEFT_ARROW  &kp DOWN_ARROW                 &kp RIGHT_ARROW  &trans
+&trans      &mt LEFT_WIN PRINTSCREEN  &trans        &mt LEFT_SHIFT LANGUAGE_2  &trans         &kp LANGUAGE_1    &trans  &trans                                   &mt (RIGHT_WIN) RS(SEMICOLON)  &kp RS(SQT)      &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -128,10 +128,10 @@
 
         FUNCTION {
             bindings = <
-&kp F1  &kp F2  &kp F3  &kp F4   &kp F5                     &trans      &trans  &kp LA(PRINTSCREEN)  &trans  &kp LC(LA(DELETE))
-&kp F6  &kp F7  &kp F8  &kp F9   &kp F10                    &trans      &trans  &kp LS(LG(S))        &trans  &kp LC(LS(ESCAPE))
-&trans  &trans  &trans  &kp F11  &kp F12                    &kp C_MUTE  &trans  &trans               &trans  &kp LC(LA(INS))
-&trans  &trans  &trans  &trans   &trans   &trans    &trans  &trans              &trans               &trans  &trans
+&kp F1  &kp F2  &kp F3  &kp F4   &kp F5                     &trans      &kp K_BACK  &kp K_PLAY_PAUSE  &kp K_FORWARD  &kp LC(LA(DELETE))
+&kp F6  &kp F7  &kp F8  &kp F9   &kp F10                    &trans      &trans      &kp LS(LG(S))     &trans         &kp LC(LS(ESCAPE))
+&trans  &trans  &trans  &kp F11  &kp F12                    &kp C_MUTE  &trans      &trans            &trans         &kp LC(LA(INS))
+&trans  &trans  &trans  &trans   &trans   &trans    &trans  &trans                  &trans            &trans         &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
